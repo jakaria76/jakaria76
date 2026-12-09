@@ -123,7 +123,7 @@
 
 <h2 align="center">📫 Reach Me Anytime</h2>
 
-- 🌍 Portfolio: [md-jakaria-mahmud.vercel.app](https://md-jakaria-mahmud.vercel.app)
+- 🌍 Portfolio: [www.jakariamahmud.site](www.jakariamahmud.site)
 - ✉️ Email: [jakariamahmud76@gmail.com](mailto:jakariamahmud76@gmail.com)
 - 💬 LinkedIn: [linkedin.com/in/md-jakaria76](https://www.linkedin.com/in/md-jakaria76/)
 - 🔬 ORCID: [orcid.org/0009-0009-3280-3012](https://orcid.org/0009-0009-3280-3012)
